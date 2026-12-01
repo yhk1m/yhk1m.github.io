@@ -14,6 +14,7 @@
     { name: 'GeoGrapher', url: 'https://geographer.bgnl.kr' },
     { name: 'e-GIS', url: 'https://e-gis.kr' },
     { name: '통사랑', url: 'https://tongsarang.kr' },
+    { name: 'IMGOing', url: 'https://imgoing.bgnl.kr' },
     { name: '지형 형성 실험실', url: 'https://topolab.bgnl.kr' },
     { name: 'Projection 3D', url: 'https://proj3d.bgnl.kr' },
     { name: '대기 대순환', url: 'https://gcs.bgnl.kr' },
