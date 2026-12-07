@@ -21,6 +21,7 @@
     { name: 'GeoSource', url: 'https://geosource.bgnl.kr' },
     { name: 'LocFinder', url: 'https://locfinder.bgnl.kr' },
     { name: 'GeoShelf', url: 'https://geoshelf.kr' },
+    { name: '197 CHALLENGE', url: 'https://197.bgnl.kr' },
     { name: '230 CHALLENGE', url: 'https://230.bgnl.kr' },
     { name: 'SpaceArchive', url: 'https://yhk1m.github.io/space-archive/' },
     { name: '2028 권장 과목', url: 'https://subjects.bgnl.kr' },
