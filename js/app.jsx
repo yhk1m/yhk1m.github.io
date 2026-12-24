@@ -2692,7 +2692,7 @@ function Footer({ lang = 'ko', visitorCounts }) {
           <div><dt>Notes</dt><dd>{notes}</dd></div>
         </dl>
         <div className="m-footer__copy m-footer__copyrow">
-          <p>&copy; 2026 Yonghyun Kim. All rights reserved.</p>
+          <p>&copy; 2026 Yonghyun Kim | yhk1m@muse.ai</p>
           <div data-bgnl-family=""></div>
         </div>
       </div>
